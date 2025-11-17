@@ -1,0 +1,13 @@
+=== Laporan File System ===
+
+Jumlah file per folder:
+documents: 15
+images: 10
+archives: 20
+logs: 20
+
+Ukuran folder:
+64K	documents
+44K	images
+84K	archives
+84K	logs
